@@ -1,0 +1,6 @@
+{
+  "name": "Global Weather Monitor",
+  "description": "A futuristic dashboard for real-time global weather and environmental analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
